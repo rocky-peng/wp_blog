@@ -1,0 +1,25 @@
+.dashicons-icon-core-next:before {
+  content: '';
+  display: block;
+  background-image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMWVtIiBoZWlnaHQ9IjFlbSIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik0xMiAyQzYuNDc4IDIgMiA2LjQ3OCAyIDEyczQuNDc4IDEwIDEwIDEwYTEuNjY0IDEuNjY0IDAgMDAxLjIzMy0yLjc4MyAxLjY1MSAxLjY1MSAwIDAxLS40MTYtMS4xMDZjMC0uOTIyLjc0NC0xLjY2NyAxLjY2Ni0xLjY2N2gxLjk2MUE1LjU1OCA1LjU1OCAwIDAwMjIgMTAuODlDMjIgNS45NzggMTcuNTIyIDIgMTIgMnoiIGZpbGw9IiNEREUzRTgiIHN0cm9rZT0iI0RERTNFOCIgc3Ryb2tlLXdpZHRoPSIxLjUiPjwvcGF0aD48Y2lyY2xlIGN4PSI2IiBjeT0iMTIiIHI9IjIiIGZpbGw9IiNGODJDMkMiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjEwLjUiIGN5PSI3IiByPSIyIiBmaWxsPSIjNENDM0ZBIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIxNyIgY3k9IjkiIHI9IjIiIGZpbGw9IiMzQkNFNEEiPjwvY2lyY2xlPjwvc3ZnPg==);
+  background-size: 20px;
+  background-position: center;
+  background-repeat: no-repeat;
+  vertical-align: middle;
+  width: 100%;
+  height: 100%;
+  padding: 0 !important;
+}
+div[id*=_core_next_] .widget-title h3:before {
+  content: '';
+  display: inline-block;
+  background-image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAuMDAwMDAwIiBoZWlnaHQ9IjIwLjAwMDAwMCIgdmlld0JveD0iMCAwIDIwIDIwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIj4KCTxkZXNjPgoJCQlDcmVhdGVkIHdpdGggUGl4c28uCgk8L2Rlc2M+Cgk8ZGVmcy8+Cgk8Y2lyY2xlIGlkPSLmpK3lnIYgMSIgY3g9IjEwLjAwMDAwMCIgY3k9IjEwLjAwMDAwMCIgcj0iMTAuMDAwMDAwIiBmaWxsPSIjRkZGRkZGIi8+Cgk8cGF0aCBpZD0iTiIgZD0iTTYuNjEzMDEgNS4xNDQ4TDguMTU0MjMgNS4xNDQ4TDEyLjI3MTkgMTIuNjg0NUwxMi4zNDE4IDEyLjgwNzZMMTMuMjgwNSA1LjE0NDhMMTQuODIxOCA1LjE0NDhMMTMuNTY2OCAxNS4zODQxTDEyLjAyODkgMTUuMzg0MUw3Ljg5NzkxIDcuODc0NEw3Ljg0MTMyIDcuNzUxMjNMNi44OTkyOCAxNS4zODQxTDUuMzYxMzkgMTUuMzg0MUw2LjYxMzAxIDUuMTQ0OFoiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZmlsbD0iI0ZGQzQ0NSIvPgo8L3N2Zz4K);
+  width: 20px;
+  height: 20px;
+  background-size: 20px;
+  background-position: center;
+  background-repeat: no-repeat;
+  vertical-align: middle;
+  left: -10px;
+  position: relative;
+}

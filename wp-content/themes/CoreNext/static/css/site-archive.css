@@ -1,0 +1,143 @@
+.page-archive {
+  padding: 10px;
+}
+.page-archive .site-title {
+  font-weight: 700;
+  font-size: 3rem;
+  line-height: 1;
+  margin-bottom: 20px;
+}
+.site-data {
+  color: var(--caption-color);
+}
+.el-table {
+  background: var(--box-background-color);
+}
+#site-archive .archive-post-list tr:hover {
+  background: var(--box-background-color);
+}
+.el-table--enable-row-hover .el-table__body tr:hover > td.el-table__cell {
+  background: var(--box-background-color);
+}
+.el-pagination.is-background .btn-next,
+.el-pagination.is-background .btn-prev,
+.el-pagination.is-background .el-pager li {
+  background: var(--box-background-color);
+}
+#site-archive .h3 {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 600;
+  color: var(--caption-color);
+}
+#site-archive .md-2-5 {
+  margin-bottom: 20px;
+}
+#site-archive .site-archive-wrap {
+  padding: 20px;
+}
+#site-archive .data-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--box-background-color);
+  padding: 24px;
+  border-radius: var(--box-border-radius);
+}
+#site-archive .data-card i {
+  font-size: 26px;
+}
+#site-archive .data-card .card-title {
+  font-size: 14px;
+  color: var(--post-excerpt-color);
+}
+#site-archive .data-card .data-number {
+  font-size: 30px;
+  color: var(--caption-color);
+}
+#site-archive .data-card-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+#site-archive .chart-list {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+#site-archive .chart-list .chart-item {
+  min-width: 0;
+  background: var(--box-background-color);
+  padding: 20px;
+}
+#site-archive .chart-module {
+  height: 300px;
+}
+#site-archive .chart-title {
+  font-size: 18px;
+  color: var(--caption-color);
+}
+#site-archive .archive-post-list-warp {
+  margin-top: 20px;
+}
+#site-archive .archive-post-list {
+  padding: 10px;
+  background: var(--box-background-color);
+}
+#site-archive .archive-post-list table {
+  background: unset;
+  border-collapse: unset;
+}
+#site-archive .archive-post-list th,
+#site-archive .archive-post-list td {
+  height: unset;
+  line-height: unset;
+  text-align: unset;
+  border: unset;
+}
+#site-archive .archive-post-list .el-table td.el-table__cell,
+#site-archive .archive-post-list .el-table th.el-table__cell.is-leaf {
+  border-bottom: 1px solid #ebeef5;
+}
+#site-archive .archive-post-list th {
+  background: unset;
+  font-weight: unset;
+}
+#site-archive .archive-post-list tr {
+  background: unset;
+}
+#site-archive .archive-post-list tr:hover {
+  background: unset;
+}
+#site-archive .archive-post-list .archive-post-list-title-a {
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+@media screen and (max-width: 800px) {
+  #site-archive .data-card-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  #site-archive .chart-list {
+    grid-template-columns: 1fr;
+  }
+  .page-archive .site-title {
+    font-size: 30px;
+  }
+  .page-archive .site-data {
+    padding: 10px;
+  }
+}
+@media screen and (max-width: 600px) {
+  #site-archive .data-card-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media screen and (max-width: 500px) {
+  #site-archive .data-card-list {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}

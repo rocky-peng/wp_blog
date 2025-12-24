@@ -1,0 +1,1 @@
+<div id="core-next-update"></div>
