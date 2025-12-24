@@ -530,8 +530,16 @@ class Theme
 
     static function getServeThemeInfo()
     {
-        error_log('pqs getServeThemeInfo');
-        return true;
+        // 固定返回指定的 JSON 数据
+        $fixed_data = [
+            'code' => 200,
+            'version' => 114,
+            'version_name' => '1.7.9.2',
+            'md5' => '241CA75ED3DA2EEF0C15D6F9392E9CE4',
+            'down_url' => 'https://theme.lovestu.com/corenext/file/CoreNext-1.7.9.2-Release.zip'
+        ];
+
+        return $fixed_data;
 //        global $core_next_set;
 //        if ($core_next_set['set_saved'] == 1) {
 //            $_n = 'theme_info_url' . $core_next_set['remote_auth'];
