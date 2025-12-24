@@ -658,8 +658,9 @@ class Ajax
         if (isset($_POST['must_get'])) {
             $must_get = true;
         }
-        if ($now_time - $core_next_expand_set['last_check_time'] > 3600 || $must_get === true) {
+        if ($now_time - $core_next_expand_set['last_check_time'] > 3600 || $must_get === true || true) {
             $info = Theme::getServeThemeInfo();
+            error_log('pqs' . print_r($info, true));
             if ($info === false) {
                 self::setAjaxDataAndDie(500, 'error');
             }

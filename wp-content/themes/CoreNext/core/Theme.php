@@ -530,6 +530,7 @@ class Theme
 
     static function getServeThemeInfo()
     {
+        error_log('pqs getServeThemeInfo');
         return true;
 //        global $core_next_set;
 //        if ($core_next_set['set_saved'] == 1) {
