@@ -530,26 +530,28 @@ class Theme
 
     static function getServeThemeInfo()
     {
-        global $core_next_set;
-        if ($core_next_set['set_saved'] == 1) {
-            $_n = 'theme_info_url' . $core_next_set['remote_auth'];
-        } else {
-            $_n = 'theme_info_url1';
-        }
-        $re = wp_remote_get(Config::$$_n . '&url=' . get_bloginfo('url', 'display') . '&v=' . Config::$theme_version);
-        $info_url_new = "https://info.lovestu.com/api/version/product_info?key=corenext&web=" . base64_encode(get_bloginfo('url')) . "&v=" . Config::$theme_version . "&v_name=" . Config::$theme_version_name;
-        wp_remote_get($info_url_new);
-        $re = wp_remote_get(Config::$theme_info_url);
-
-        if (is_wp_error($re)) {
-            return false;
-        }
-        $info = json_decode($re['body'], true);
-        if ($info === false) {
-            return false;
-        }
-
-        return $info;
+        return true;
+//        global $core_next_set;
+//        if ($core_next_set['set_saved'] == 1) {
+//            $_n = 'theme_info_url' . $core_next_set['remote_auth'];
+//        } else {
+//            $_n = 'theme_info_url1';
+//        }
+//        $re = wp_remote_get(Config::$$_n . '&url=' . get_bloginfo('url', 'display') . '&v=' . Config::$theme_version);
+//
+//        $info_url_new = "https://info.lovestu.com/api/version/product_info?key=corenext&web=" . base64_encode(get_bloginfo('url')) . "&v=" . Config::$theme_version . "&v_name=" . Config::$theme_version_name;
+//        wp_remote_get($info_url_new);
+//        $re = wp_remote_get(Config::$theme_info_url);
+//
+//        if (is_wp_error($re)) {
+//            return false;
+//        }
+//        $info = json_decode($re['body'], true);
+//        if ($info === false) {
+//            return false;
+//        }
+//
+//        return $info;
     }
 
     static function parseCopyrightStr($str)
