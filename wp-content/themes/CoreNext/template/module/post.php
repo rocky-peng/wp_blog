@@ -1,5 +1,5 @@
 <?php namespace core_next;
-global $core_next_set,$core_next_expand_set;
+global $core_next_set;
 ?>
 <div class="post-warp">
     <div class="crumbs-warp">
@@ -31,29 +31,13 @@ global $core_next_set,$core_next_expand_set;
     </div>
     <?php
     $post_info = [];
-    $category = get_the_category();
-    $post_id = get_the_ID();
     $post_info['author'] = WordPress::getUserDisplayName();
-
     $user_id = get_post_field('post_author', get_the_ID());
-    $_user = get_user_by('id', $user_id);
-
-    $post_info['author_img'] = Theme::getUserAvatar($_user->user_email);
     $post_info['author_url'] = get_author_posts_url($user_id);
     $post_info['time'] = get_the_time('Y-n-j');
-    if (!WordPress::isAdmin($user_id)) {
-        $post_info['hide_admin_icon'] = 'true';
-    } else {
-        $post_info['hide_admin_icon'] = 'false';
-    }
-    $post_info['admin_icon_url'] = Config::$img_url . '/admin-icon.svg';
     $post_info['cat_html'] = '<div><i class="czs-folder-l"></i> ';
-    if (function_exists('the_views')) {
-        $post_info['views_html'] = '<div><i class="el-icon-view"></i> ' . Tools::viewsConvert(intval(get_post_meta($post_id, 'views', true))) . '</div>';
-    } else {
-        $post_info['views_html'] = '';
-    }
-
+    $category = get_the_category();
+    $post_id = get_the_ID();
     if (!empty($category)) {
         $i = 0;
         foreach ($category as $cat) {
@@ -72,11 +56,7 @@ global $core_next_set,$core_next_expand_set;
     } else {
         $post_info['edit_url'] = '';
     }
-    if ($core_next_expand_set['post_user_card']) {
-        echo Template::getTemplateHtmlByDOMDocument('post-info-warp', $post_info);
-    }else{
-        echo Template::getTemplateHtmlByDOMDocument('post-info-warp-old', $post_info);
-    }
+    echo Template::getTemplateHtml('post-info-warp', $post_info);
 
     ?>
     <div class="content-warp<?php if ($core_next_set['read_more_content']) {

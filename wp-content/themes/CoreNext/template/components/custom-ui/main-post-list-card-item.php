@@ -19,7 +19,7 @@
                     <a href="{cate_url}" target="_blank">#{cate_name}</a>
                 </div>
                 <div class="c-meta-right">
-                    <span hide="{hide_views}"><i class="el-icon-view"></i> {views}</span>
+                    <span hide="{hide_views"><i class="el-icon-view"></i> {views}</span>
                     <span><i class="el-icon-chat-square"></i> {comment_number}</span>
                     <span><i class="czs-heart-l"></i> {post_like}</span>
                 </div>

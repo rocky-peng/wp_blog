@@ -28,11 +28,10 @@ class LoadFiles {
 		add_action( 'wp_enqueue_scripts', array( static::class, '_LoadFileOnSite' ) );
 
         add_action( 'wp_footer', function () {
-            if (is_admin()) {
-                return;
-            }
-			WordPress::loadCss( 'core_next_footer', 'main.min.css' );
+			WordPress::loadCss( 'core_next_footer', 'main.css' );
 		} );
+
+
 
 		add_action( 'admin_footer', function () {
 			?>
@@ -69,7 +68,7 @@ class LoadFiles {
 		wp_localize_script( 'vue2', Config::$theme_name, Options::getFrontOptions() );
 
 		WordPress::loadJS( 'core_next_global', 'global.min.js', true, [], true );
-		WordPress::loadCss( 'core_next', 'main.min.css' );
+		WordPress::loadCss( 'core_next', 'main.css' );
 
 		if ( $core_next_set['icon_font_js_url'] != '' ) {
 			WordPress::loadJS( 'icon-front', $core_next_set['icon_font_js_url'], false );
@@ -115,7 +114,7 @@ class LoadFiles {
 
 		if ( is_home() ) {
 			if ( $core_next_set['custom_home_open'] ) {
-				WordPress::loadCss( 'custom-home', 'custom-home.min.css' );
+				WordPress::loadCss( 'custom-home', 'custom-home.css' );
 				WordPress::loadJS( 'custom-home', 'custom-home.min.js', true, [], true );
 			}
 		}
@@ -298,14 +297,13 @@ class LoadFiles {
 		<?php
 		//dark
 		if ( Theme::isDark() ) {
-			$dark_css = Config::$css_url . "/dark.min.css?v=" . Config::$theme_version;
+			$dark_css = Config::$css_url . "/dark.css?v=" . Config::$theme_version;
 			echo '<link rel="stylesheet" href="' . $dark_css . '" id="dark-css">';
 
 		}
 	}
 
 	static function _LoadFileOnAdmin( $hook ) {
-        global $core_next_expand_set;
 		WordPress::loadCss( 'core_next_admin', 'admin.css' );
 		wp_localize_script( 'jquery', Config::$theme_name, Options::getAdminOptions() );
 		if ( $hook == 'post-new.php' || $hook == 'post.php' ) {
@@ -314,14 +312,6 @@ class LoadFiles {
 			WordPress::loadJS( 'core_next_post_meta', 'post-meta.min.js', true, [], true );
 			WordPress::loadJS( 'core-next-editor', 'editor.min.js', true, [ 'jquery' ], true );
 			wp_enqueue_script( 'layer', Config::$lib_url . "/layer/layer.js" );
-            if ($core_next_expand_set['post_ai_thumbnail']) {
-                if (Config::$is_development) {
-                    echo '<script type="module" src="http://localhost:7001/@vite/client"></script>';
-                    echo '<script type="module" src="http://localhost:7001/vue/entry/editor-power.js"></script>';
-                }else{
-                    WordPress::echoJS('editor-power.min.js');
-                }
-            }
 		} elseif ( $hook === 'widgets.php' ) {
 			WordPress::loadCss( 'core_next_widgets', 'admin-widgets.css' );
 			WordPress::loadJS( 'core_next_admin_widget', 'admin-widget.js', true, [], true );

@@ -37,8 +37,8 @@ class Config {
 		self::$css_url            = self::$static_url . '/css';
 		self::$lib_url            = self::$static_url . '/lib';
 		self::$img_url            = self::$static_url . '/img';
-		self::$theme_version      = 114;
-		self::$theme_version_name = '1.7.9.2';
+		self::$theme_version      = 108;
+		self::$theme_version_name = '1.7.4.5';
 		self::$set_name           = 'core_next_set';
 		self::$expand_set_name    = 'core_next_set_expand';
 		self::$new_set_name       = 'core_next_new_set';
@@ -47,7 +47,7 @@ class Config {
 		self::$theme_info_url     = 'https://proxy.lovestu.justdopay.top/theme/corenext';
 		self::$child_theme_url    = get_stylesheet_directory_uri();
 		self::$child_theme_path   = get_stylesheet_directory();
-		self::$is_development = false;
+		self::$is_development     = true;
 		$root_dir                 = wp_normalize_path( ABSPATH );
 		$root_url                 = get_bloginfo( 'url' );
 		self::$avatar_path        = $root_dir . '/wp-content/uploads/core_next_avatar';

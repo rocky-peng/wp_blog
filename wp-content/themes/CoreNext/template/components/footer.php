@@ -6,7 +6,8 @@
             </div>
             <div class="footer-menu-list" hide="{footer_menu_hide}">{footer_menu}</div>
             <div hide="{hide_copyright}">
-                Copyright © {date} {site_name} <a href="https://www.lovestu.com/corenext" target="_blank">CoreNext</a> Powered by WordPress
+<!--                Copyright © {date} {site_name} <a href="https://www.lovestu.com/corenext" target="_blank">CoreNext</a> Powered by WordPress-->
+                Copyright © {date} {site_name} Powered by WordPress
             </div>
             <div class="icp-warp" id="icp-warp">
                 <div hide="{hide_icp}">

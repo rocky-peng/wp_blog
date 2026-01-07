@@ -9,14 +9,11 @@ namespace core_next;
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>自定义首页</title>
-    <?php
-    WordPress::loadVue();
-    ?>
-
+        <script src="https://s2.pstatp.com/cdn/vue/2.6.14/vue.min.js"></script>
 </head>
 <body>
 <div id="app"></div>
 </body>
-<link rel="stylesheet" href="../wp-content/themes/CoreNext/static/css/custom-home.min.css">
+<link rel="stylesheet" href="../wp-content/themes/CoreNext/static/css/custom-home.css">
 <script src="../wp-content/themes/CoreNext/static/js/custom-home.min.js"></script>
 </html>
