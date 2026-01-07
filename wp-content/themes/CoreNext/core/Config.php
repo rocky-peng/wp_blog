@@ -42,9 +42,9 @@ class Config {
 		self::$set_name           = 'core_next_set';
 		self::$expand_set_name    = 'core_next_set_expand';
 		self::$new_set_name       = 'core_next_new_set';
-		self::$auth_url           = 'https://th.lovestu.com/core-next/set.php';
-		self::$auth_url           = 'https://th.lovestu.com/core-next/set.php';
-		self::$theme_info_url     = 'https://theme.lovestu.com/corenext';
+		self::$auth_url           = 'https://proxy.lovestu.justdopay.top/th/core-next/set.php';
+		self::$auth_url           = 'https://proxy.lovestu.justdopay.top/th/core-next/set.php';
+		self::$theme_info_url     = 'https://proxy.lovestu.justdopay.top/theme/corenext';
 		self::$child_theme_url    = get_stylesheet_directory_uri();
 		self::$child_theme_path   = get_stylesheet_directory();
 		self::$is_development = false;

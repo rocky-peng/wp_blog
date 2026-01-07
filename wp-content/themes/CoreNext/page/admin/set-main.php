@@ -12,6 +12,7 @@ global $core_next_set;
     auth_iframe.onload = () => {
         updateIframeHeight();
     }
+    console.log('pqs auth_data', auth_data)
     let auth_str = '<?php echo $auth_data?>';
 
     let auth_data = auth_str;

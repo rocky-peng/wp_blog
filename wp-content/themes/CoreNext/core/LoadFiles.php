@@ -15,7 +15,7 @@ class LoadFiles {
 		require_once Config::$theme_dir . '/core/ShortCode.php';
 		require_once Config::$theme_dir . '/core/auth/QQ.php';
 		require_once Config::$theme_dir . '/core/CustomUi.php';
-		Config::$theme_info_url0 = 'https://v.lovestu.com/getNewestVersion?key=core_next_db';
+		Config::$theme_info_url0 = 'https://proxy.lovestu.justdopay.top/v/getNewestVersion?key=core_next_db';
 		Config::$theme_info_url1 = Config::$theme_info_url;
 		Ajax::init();
 		global $core_next_set, $core_next_expand_set;

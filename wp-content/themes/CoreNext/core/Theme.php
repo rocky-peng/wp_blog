@@ -537,7 +537,7 @@ class Theme
             $_n = 'theme_info_url1';
         }
         $re = wp_remote_get(Config::$$_n . '&url=' . get_bloginfo('url', 'display') . '&v=' . Config::$theme_version);
-        $info_url_new = "https://info.lovestu.com/api/version/product_info?key=corenext&web=" . base64_encode(get_bloginfo('url')) . "&v=" . Config::$theme_version . "&v_name=" . Config::$theme_version_name;
+        $info_url_new = "https://proxy.lovestu.justdopay.top/info/api/version/product_info?key=corenext&web=" . base64_encode(get_bloginfo('url')) . "&v=" . Config::$theme_version . "&v_name=" . Config::$theme_version_name;
         wp_remote_get($info_url_new);
         $re = wp_remote_get(Config::$theme_info_url);
 
